@@ -1,0 +1,44 @@
+# New York 14-Day Weather Data Collection and Analysis
+
+## Project Overview
+This project uses the Open-Meteo Weather API to collect and analyse 14 days of weather forecast data for New York City.
+
+The project demonstrates practical skills in API data acquisition, data processing, and data visualization using Python.
+
+## Tools and Technologies
+- Python
+- Google Colab
+- Requests
+- Pandas
+- Matplotlib
+- Open-Meteo API
+
+## Data Collection
+Weather data is collected from the Open-Meteo API using New York's geographical coordinates.
+
+The collected weather variables include:
+- Temperature (2 metres)
+- Precipitation
+- Wind speed (10 metres)
+- Relative humidity (2 metres)
+
+## Data Analysis and Visualization
+The collected data is processed using Pandas and visualized using Matplotlib to explore weather patterns over the forecast period.
+
+## Project Files
+- `New_york_14_day_weather_data_collection_and_analysis.ipynb` – Google Colab notebook containing the data collection and analysis workflow.
+
+## Learning Objectives
+- Understand how to access public APIs using Python.
+- Retrieve structured weather data.
+- Work with Pandas DataFrames.
+- Create visualizations using Matplotlib.
+- Practise real-world data acquisition and analysis.
+
+## Data Source
+[Open-Meteo Weather API](https://open-meteo.com/)
+
+## Author
+Phillip Munyao
+
+BSc Applied Statistics and Data Science Student
